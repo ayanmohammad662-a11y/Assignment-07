@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+
+.hero-section {
+    background-color: #22252a;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero-section h1 {
+    font-size: 40px;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+.yellow-text {
+    color: #ffcc00;
+    font-weight: bold;
+    margin: 0;
+}
+
+.sub-title {
+    color: #a0a5b0;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.description {
+    max-width: 600px;
+    margin: 20px auto;
+    color: #dddddd;
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+.btn-yellow {
+    background-color: #ffcc00;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #ffcc00;
+    color: #ffcc00;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.about-section {
+    background-color: #f7f7f3;
+    color: #333;
+    padding: 60px 20px;
+}
+
+.yellow-text-dark {
+    color: #bfa100;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.about-p {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    color: #555;
+    line-height: 1.6;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    width: 80%;
+    margin: 40px auto;
+}
+
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.05);
+    font-size: 14px;
+}
+
+.connect-section {
+    background-color: #e3f2fd;
+    color: #333;
+    padding: 60px 20px;
+}
+
+.blue-text {
+    color: #0288d1;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn-blue {
+    background-color: #03a9f4;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
